@@ -38,3 +38,20 @@ README.md
 - Cloud data logging
 - Mobile application support
 - Advanced predictive maintenance
+  
+## Project Images
+
+### Prototype
+![Prototype](Images/Screenshot%202026-06-25%20182013.png)
+
+### Block Diagram
+![Block Diagram](Images/Screenshot%202026-06-25%20182051.png)
+
+### Circuit Diagram
+![Circuit Diagram](Images/Screenshot%202026-06-25%20182105.png)
+
+### Flowchart
+![Flowchart](Images/Screenshot%202026-06-25%20182129.png)
+
+### System Flow
+![System Flow](Images/Screenshot%202026-06-25%20182143.png)
