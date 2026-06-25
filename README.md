@@ -47,7 +47,6 @@ README.md
 ### Block Diagram
 ![Block Diagram](Images/Screenshot%202026-06-25%20182051.png)
 
-### Circuit Diagram
 ![Circuit Diagram](Images/Screenshot%202026-06-25%20182105.png)
 
 ### Flowchart
